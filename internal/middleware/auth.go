@@ -31,7 +31,7 @@ type Claims struct {
 
 // GenerateToken generates a new JWT token for a given user.
 func GenerateToken(userID, username string) (string, error) {
-	expirationTime := time.Now().Add(24 * time.Hour)
+	expirationTime := time.Now().Add(90 * 24 * time.Hour)
 	claims := &Claims{
 		UserID:   userID,
 		Username: username,
